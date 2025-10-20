@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Colors — Online Clothing Store</title>
+  <meta name="description" content="Colors — curated clothing for men & women. Simple, stylish, ready to ship." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">Colors</h1>
+      <div class="header-actions">
+        <input id="search" placeholder="Search products (e.g., hoodie)" aria-label="Search products" />
+        <div class="filters">
+          <button class="filter-btn active" data-cat="All">All</button>
+          <button class="filter-btn" data-cat="Casual">Casual</button>
+          <button class="filter-btn" data-cat="Formal">Formal</button>
+          <button class="filter-btn" data-cat="Sportswear">Sportswear</button>
+          <button class="filter-btn" data-cat="Ethnic">Ethnic</button>
+        </div>
+        <button id="cartBtn" class="cart-btn">Cart (<span id="cartCount">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="products" id="products"></section>
+
+    <aside class="sidebar">
+      <div class="card">
+        <h3>Order Summary</h3>
+        <div id="cartItems" class="cart-items">Cart is empty</div>
+        <div class="subtotal-row">
+          <div>Subtotal</div>
+          <div id="subtotal">₹0</div>
+        </div>
+        <button id="checkoutBtn" class="checkout-btn" disabled>Checkout (disabled)</button>
+        <small class="muted">Payments not configured. Enable a payment gateway later.</small>
+      </div>
+
+      <div class="card about">
+        <h4>About</h4>
+        <p>Colors — curated clothing for men & women. Simple, stylish, ready to ship.</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">©  Colors — Made with care.</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
